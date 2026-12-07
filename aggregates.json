@@ -1,33 +1,13 @@
 [
   {
-    "bucketStart": "2026-12-06T21:10:00.000Z",
-    "bucketEnd": "2026-12-06T21:15:00.000Z",
-    "source": "dxCluster",
-    "band": "80m",
-    "region": "EUROPE",
-    "weightedSpotCount": 0.07200415515730643,
-    "uniqueStationCount": 1,
-    "uniquePathCount": 1
-  },
-  {
-    "bucketStart": "2026-12-06T21:20:00.000Z",
-    "bucketEnd": "2026-12-06T21:25:00.000Z",
-    "source": "dxCluster",
-    "band": "40m",
-    "region": "NORTH_AMERICA",
-    "weightedSpotCount": 1.7858372157812026,
-    "uniqueStationCount": 1,
-    "uniquePathCount": 1
-  },
-  {
-    "bucketStart": "2026-12-06T21:25:00.000Z",
-    "bucketEnd": "2026-12-06T21:30:00.000Z",
+    "bucketStart": "2026-12-07T02:40:00.000Z",
+    "bucketEnd": "2026-12-07T02:45:00.000Z",
     "source": "rbn",
     "band": "40m",
     "region": "EUROPE",
-    "weightedSpotCount": 5.797426770911284,
-    "uniqueStationCount": 6,
-    "uniquePathCount": 6,
-    "averageSnr": 17.333333333333332
+    "weightedSpotCount": 7.7299023612150455,
+    "uniqueStationCount": 8,
+    "uniquePathCount": 8,
+    "averageSnr": 10.875
   }
 ]
