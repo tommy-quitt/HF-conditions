@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "bucketStart": "2026-12-15T21:55:00.000Z",
+    "bucketEnd": "2026-12-15T22:00:00.000Z",
+    "source": "dxCluster",
+    "band": "80m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.07200415515730643,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-15T21:55:00.000Z",
+    "bucketEnd": "2026-12-15T22:00:00.000Z",
+    "source": "dxCluster",
+    "band": "15m",
+    "region": "NORTH_AMERICA",
+    "weightedSpotCount": 1.9353096505413148,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  }
+]
