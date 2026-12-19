@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "bucketStart": "2026-12-19T06:45:00.000Z",
+    "bucketEnd": "2026-12-19T06:50:00.000Z",
+    "source": "dxCluster",
+    "band": "40m",
+    "region": "EUROPE",
+    "weightedSpotCount": 1.3772481228223061,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-19T06:45:00.000Z",
+    "bucketEnd": "2026-12-19T06:50:00.000Z",
+    "source": "dxCluster",
+    "band": "20m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.9901486444387465,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-19T06:55:00.000Z",
+    "bucketEnd": "2026-12-19T07:00:00.000Z",
+    "source": "rbn",
+    "band": "20m",
+    "region": "EUROPE",
+    "weightedSpotCount": 7.7299023612150455,
+    "uniqueStationCount": 8,
+    "uniquePathCount": 8,
+    "averageSnr": 23.75
+  }
+]
