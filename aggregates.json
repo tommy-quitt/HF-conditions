@@ -1,7 +1,7 @@
 [
   {
-    "bucketStart": "2026-12-19T17:05:00.000Z",
-    "bucketEnd": "2026-12-19T17:10:00.000Z",
+    "bucketStart": "2026-12-19T20:05:00.000Z",
+    "bucketEnd": "2026-12-19T20:10:00.000Z",
     "source": "dxCluster",
     "band": "40m",
     "region": "EUROPE",
@@ -10,68 +10,8 @@
     "uniquePathCount": 1
   },
   {
-    "bucketStart": "2026-12-19T17:10:00.000Z",
-    "bucketEnd": "2026-12-19T17:15:00.000Z",
-    "source": "dxCluster",
-    "band": "80m",
-    "region": "EUROPE",
-    "weightedSpotCount": 0.09544165653289369,
-    "uniqueStationCount": 1,
-    "uniquePathCount": 1
-  },
-  {
-    "bucketStart": "2026-12-19T17:10:00.000Z",
-    "bucketEnd": "2026-12-19T17:15:00.000Z",
-    "source": "dxCluster",
-    "band": "20m",
-    "region": "NORTH_AMERICA",
-    "weightedSpotCount": 0.935677853195414,
-    "uniqueStationCount": 1,
-    "uniquePathCount": 1
-  },
-  {
-    "bucketStart": "2026-12-19T17:10:00.000Z",
-    "bucketEnd": "2026-12-19T17:15:00.000Z",
-    "source": "dxCluster",
-    "band": "30m",
-    "region": "EUROPE",
-    "weightedSpotCount": 0.8803657911898274,
-    "uniqueStationCount": 1,
-    "uniquePathCount": 1
-  },
-  {
-    "bucketStart": "2026-12-19T17:15:00.000Z",
-    "bucketEnd": "2026-12-19T17:20:00.000Z",
-    "source": "dxCluster",
-    "band": "20m",
-    "region": "NORTH_AMERICA",
-    "weightedSpotCount": 1.871355706390828,
-    "uniqueStationCount": 1,
-    "uniquePathCount": 1
-  },
-  {
-    "bucketStart": "2026-12-19T17:15:00.000Z",
-    "bucketEnd": "2026-12-19T17:20:00.000Z",
-    "source": "dxCluster",
-    "band": "40m",
-    "region": "EUROPE",
-    "weightedSpotCount": 0.7883928457559045,
-    "uniqueStationCount": 2,
-    "uniquePathCount": 2
-  },
-  {
-    "bucketStart": "2026-12-19T17:15:00.000Z",
-    "bucketEnd": "2026-12-19T17:20:00.000Z",
-    "source": "dxCluster",
-    "band": "20m",
-    "region": "EUROPE",
-    "weightedSpotCount": 0.935677853195414,
-    "uniqueStationCount": 1,
-    "uniquePathCount": 1
-  },
-  {
-    "bucketStart": "2026-12-19T17:20:00.000Z",
-    "bucketEnd": "2026-12-19T17:25:00.000Z",
+    "bucketStart": "2026-12-19T20:10:00.000Z",
+    "bucketEnd": "2026-12-19T20:15:00.000Z",
     "source": "dxCluster",
     "band": "40m",
     "region": "EUROPE",
@@ -80,47 +20,76 @@
     "uniquePathCount": 1
   },
   {
-    "bucketStart": "2026-12-19T17:20:00.000Z",
-    "bucketEnd": "2026-12-19T17:25:00.000Z",
-    "source": "rbn",
+    "bucketStart": "2026-12-19T20:10:00.000Z",
+    "bucketEnd": "2026-12-19T20:15:00.000Z",
+    "source": "dxCluster",
     "band": "80m",
     "region": "EUROPE",
-    "weightedSpotCount": 10.628615746670686,
-    "uniqueStationCount": 11,
-    "uniquePathCount": 11,
-    "averageSnr": 12.909090909090908
+    "weightedSpotCount": 0.09544165653289369,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
   },
   {
-    "bucketStart": "2026-12-19T17:20:00.000Z",
-    "bucketEnd": "2026-12-19T17:25:00.000Z",
-    "source": "rbn",
-    "band": "20m",
-    "region": "NORTH_AMERICA",
-    "weightedSpotCount": 2.8987133854556415,
-    "uniqueStationCount": 3,
-    "uniquePathCount": 3,
-    "averageSnr": 12.333333333333334
+    "bucketStart": "2026-12-19T20:15:00.000Z",
+    "bucketEnd": "2026-12-19T20:20:00.000Z",
+    "source": "dxCluster",
+    "band": "40m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.8222321123268063,
+    "uniqueStationCount": 2,
+    "uniquePathCount": 2
   },
   {
-    "bucketStart": "2026-12-19T17:20:00.000Z",
-    "bucketEnd": "2026-12-19T17:25:00.000Z",
+    "bucketStart": "2026-12-19T20:15:00.000Z",
+    "bucketEnd": "2026-12-19T20:20:00.000Z",
+    "source": "dxCluster",
+    "band": "80m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.9884529019434002,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-19T20:15:00.000Z",
+    "bucketEnd": "2026-12-19T20:20:00.000Z",
+    "source": "dxCluster",
+    "band": "160m",
+    "region": "ASIA",
+    "weightedSpotCount": 0.935677853195414,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-19T20:20:00.000Z",
+    "bucketEnd": "2026-12-19T20:25:00.000Z",
     "source": "rbn",
     "band": "40m",
     "region": "EUROPE",
-    "weightedSpotCount": 4.831188975759403,
-    "uniqueStationCount": 4,
-    "uniquePathCount": 4,
-    "averageSnr": 19.2
+    "weightedSpotCount": 5.797426770911284,
+    "uniqueStationCount": 6,
+    "uniquePathCount": 6,
+    "averageSnr": 15.5
   },
   {
-    "bucketStart": "2026-12-19T17:20:00.000Z",
-    "bucketEnd": "2026-12-19T17:25:00.000Z",
+    "bucketStart": "2026-12-19T20:20:00.000Z",
+    "bucketEnd": "2026-12-19T20:25:00.000Z",
     "source": "rbn",
-    "band": "20m",
+    "band": "40m",
+    "region": "NORTH_AMERICA",
+    "weightedSpotCount": 1.9324755903037611,
+    "uniqueStationCount": 2,
+    "uniquePathCount": 2,
+    "averageSnr": 11
+  },
+  {
+    "bucketStart": "2026-12-19T20:20:00.000Z",
+    "bucketEnd": "2026-12-19T20:25:00.000Z",
+    "source": "rbn",
+    "band": "80m",
     "region": "EUROPE",
     "weightedSpotCount": 2.8987133854556415,
     "uniqueStationCount": 3,
     "uniquePathCount": 3,
-    "averageSnr": 8.333333333333334
+    "averageSnr": 20
   }
 ]
