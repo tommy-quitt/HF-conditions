@@ -1,72 +1,114 @@
 [
   {
-    "bucketStart": "2026-12-20T07:00:00.000Z",
-    "bucketEnd": "2026-12-20T07:05:00.000Z",
+    "bucketStart": "2026-12-20T13:00:00.000Z",
+    "bucketEnd": "2026-12-20T13:05:00.000Z",
     "source": "dxCluster",
-    "band": "40m",
+    "band": "15m",
     "region": "EUROPE",
-    "weightedSpotCount": 0.032633595568597934,
+    "weightedSpotCount": 0.4017048779599291,
     "uniqueStationCount": 1,
     "uniquePathCount": 1
   },
   {
-    "bucketStart": "2026-12-20T07:05:00.000Z",
-    "bucketEnd": "2026-12-20T07:10:00.000Z",
-    "source": "dxCluster",
-    "band": "40m",
-    "region": "EUROPE",
-    "weightedSpotCount": 0.032633595568597934,
-    "uniqueStationCount": 1,
-    "uniquePathCount": 1
-  },
-  {
-    "bucketStart": "2026-12-20T07:05:00.000Z",
-    "bucketEnd": "2026-12-20T07:10:00.000Z",
-    "source": "dxCluster",
-    "band": "20m",
-    "region": "ASIA",
-    "weightedSpotCount": 0.935677853195414,
-    "uniqueStationCount": 1,
-    "uniquePathCount": 1
-  },
-  {
-    "bucketStart": "2026-12-20T07:05:00.000Z",
-    "bucketEnd": "2026-12-20T07:10:00.000Z",
+    "bucketStart": "2026-12-20T13:00:00.000Z",
+    "bucketEnd": "2026-12-20T13:05:00.000Z",
     "source": "dxCluster",
     "band": "20m",
     "region": "EUROPE",
-    "weightedSpotCount": 2.621583663560328,
+    "weightedSpotCount": 1.42543311862205,
     "uniqueStationCount": 2,
     "uniquePathCount": 2
   },
   {
-    "bucketStart": "2026-12-20T07:10:00.000Z",
-    "bucketEnd": "2026-12-20T07:15:00.000Z",
+    "bucketStart": "2026-12-20T13:00:00.000Z",
+    "bucketEnd": "2026-12-20T13:05:00.000Z",
     "source": "dxCluster",
-    "band": "20m",
-    "region": "ASIA",
-    "weightedSpotCount": 0.935677853195414,
+    "band": "12m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.07200415515730643,
     "uniqueStationCount": 1,
     "uniquePathCount": 1
   },
   {
-    "bucketStart": "2026-12-20T07:10:00.000Z",
-    "bucketEnd": "2026-12-20T07:15:00.000Z",
+    "bucketStart": "2026-12-20T13:05:00.000Z",
+    "bucketEnd": "2026-12-20T13:10:00.000Z",
+    "source": "dxCluster",
+    "band": "15m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.811384509788684,
+    "uniqueStationCount": 2,
+    "uniquePathCount": 2
+  },
+  {
+    "bucketStart": "2026-12-20T13:05:00.000Z",
+    "bucketEnd": "2026-12-20T13:10:00.000Z",
+    "source": "dxCluster",
+    "band": "20m",
+    "region": "NORTH_AMERICA",
+    "weightedSpotCount": 0.6752051614525499,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-20T13:10:00.000Z",
+    "bucketEnd": "2026-12-20T13:15:00.000Z",
+    "source": "dxCluster",
+    "band": "15m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.6752051614525499,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-20T13:10:00.000Z",
+    "bucketEnd": "2026-12-20T13:15:00.000Z",
+    "source": "dxCluster",
+    "band": "15m",
+    "region": "NORTH_AMERICA",
+    "weightedSpotCount": 0.08589749087960433,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-20T13:10:00.000Z",
+    "bucketEnd": "2026-12-20T13:15:00.000Z",
     "source": "dxCluster",
     "band": "40m",
     "region": "EUROPE",
-    "weightedSpotCount": 0.22719916422842504,
+    "weightedSpotCount": 0.0979007867057938,
     "uniqueStationCount": 3,
     "uniquePathCount": 3
   },
   {
-    "bucketStart": "2026-12-20T07:10:00.000Z",
-    "bucketEnd": "2026-12-20T07:15:00.000Z",
+    "bucketStart": "2026-12-20T13:15:00.000Z",
+    "bucketEnd": "2026-12-20T13:20:00.000Z",
     "source": "dxCluster",
-    "band": "15m",
-    "region": "EUROPE",
-    "weightedSpotCount": 0.12186129910175957,
+    "band": "20m",
+    "region": "NORTH_AMERICA",
+    "weightedSpotCount": 0.7502279571694999,
     "uniqueStationCount": 1,
-    "uniquePathCount": 2
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-20T13:15:00.000Z",
+    "bucketEnd": "2026-12-20T13:20:00.000Z",
+    "source": "rbn",
+    "band": "20m",
+    "region": "EUROPE",
+    "weightedSpotCount": 5.797426770911284,
+    "uniqueStationCount": 6,
+    "uniquePathCount": 6,
+    "averageSnr": 19.333333333333332
+  },
+  {
+    "bucketStart": "2026-12-20T13:15:00.000Z",
+    "bucketEnd": "2026-12-20T13:20:00.000Z",
+    "source": "rbn",
+    "band": "20m",
+    "region": "NORTH_AMERICA",
+    "weightedSpotCount": 1.9324755903037611,
+    "uniqueStationCount": 2,
+    "uniquePathCount": 2,
+    "averageSnr": 16.5
   }
 ]
