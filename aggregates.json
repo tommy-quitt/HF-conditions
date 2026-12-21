@@ -1,9 +1,9 @@
 [
   {
-    "bucketStart": "2026-12-20T23:50:00.000Z",
-    "bucketEnd": "2026-12-20T23:55:00.000Z",
+    "bucketStart": "2026-12-21T03:35:00.000Z",
+    "bucketEnd": "2026-12-21T03:40:00.000Z",
     "source": "dxCluster",
-    "band": "160m",
+    "band": "40m",
     "region": "EUROPE",
     "weightedSpotCount": 0.07200415515730643,
     "uniqueStationCount": 1,
