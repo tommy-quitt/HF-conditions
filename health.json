@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T14:33:52.875Z",
+  "generatedAt": "2026-12-24T20:14:00.379Z",
   "sources": [
     {
       "source": "noaa",
       "status": "connected",
-      "lastObservationAt": "2026-12-24T09:00:00Z",
+      "lastObservationAt": "2026-12-24T17:00:00Z",
       "eventsLastFiveMinutes": 1
     },
     {
@@ -16,14 +16,14 @@
     {
       "source": "dxCluster",
       "status": "connected",
-      "lastObservationAt": "2026-12-24T14:33:49.000Z",
-      "eventsLastFiveMinutes": 126
+      "lastObservationAt": "2026-12-24T20:13:59.000Z",
+      "eventsLastFiveMinutes": 96
     },
     {
       "source": "rbn",
       "status": "connected",
-      "lastObservationAt": "2026-12-24T14:35:00.000Z",
-      "eventsLastFiveMinutes": 673
+      "lastObservationAt": "2026-12-24T20:15:00.000Z",
+      "eventsLastFiveMinutes": 278
     }
   ]
 }
