@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "bucketStart": "2026-12-24T06:55:00.000Z",
+    "bucketEnd": "2026-12-24T07:00:00.000Z",
+    "source": "rbn",
+    "band": "20m",
+    "region": "EUROPE",
+    "weightedSpotCount": 1.9324755903037611,
+    "uniqueStationCount": 2,
+    "uniquePathCount": 2,
+    "averageSnr": 2.5
+  }
+]
