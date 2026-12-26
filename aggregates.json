@@ -1,11 +1,71 @@
 [
   {
-    "bucketStart": "2026-12-26T02:55:00.000Z",
-    "bucketEnd": "2026-12-26T03:00:00.000Z",
+    "bucketStart": "2026-12-26T09:30:00.000Z",
+    "bucketEnd": "2026-12-26T09:35:00.000Z",
     "source": "dxCluster",
-    "band": "40m",
+    "band": "20m",
     "region": "EUROPE",
-    "weightedSpotCount": 0.07200415515730643,
+    "weightedSpotCount": 0.033899246071755006,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-26T09:30:00.000Z",
+    "bucketEnd": "2026-12-26T09:35:00.000Z",
+    "source": "dxCluster",
+    "band": "20m",
+    "region": "ASIA",
+    "weightedSpotCount": 0.8980472384746959,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-26T09:35:00.000Z",
+    "bucketEnd": "2026-12-26T09:40:00.000Z",
+    "source": "dxCluster",
+    "band": "20m",
+    "region": "EUROPE",
+    "weightedSpotCount": 1.1310296631514214,
+    "uniqueStationCount": 4,
+    "uniquePathCount": 4
+  },
+  {
+    "bucketStart": "2026-12-26T09:40:00.000Z",
+    "bucketEnd": "2026-12-26T09:45:00.000Z",
+    "source": "dxCluster",
+    "band": "15m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.12156101231019102,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-26T09:40:00.000Z",
+    "bucketEnd": "2026-12-26T09:45:00.000Z",
+    "source": "dxCluster",
+    "band": "20m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.9526274762312915,
+    "uniqueStationCount": 2,
+    "uniquePathCount": 2
+  },
+  {
+    "bucketStart": "2026-12-26T09:45:00.000Z",
+    "bucketEnd": "2026-12-26T09:50:00.000Z",
+    "source": "dxCluster",
+    "band": "20m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.016949623035877503,
+    "uniqueStationCount": 1,
+    "uniquePathCount": 1
+  },
+  {
+    "bucketStart": "2026-12-26T09:45:00.000Z",
+    "bucketEnd": "2026-12-26T09:50:00.000Z",
+    "source": "dxCluster",
+    "band": "15m",
+    "region": "EUROPE",
+    "weightedSpotCount": 0.12156101231019102,
     "uniqueStationCount": 1,
     "uniquePathCount": 1
   }
